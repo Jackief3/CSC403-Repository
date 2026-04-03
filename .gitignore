@@ -1,0 +1,22 @@
+# Ignore data folder (large files)
+data/
+
+# Compiled Java files
+*.class
+
+# Build folders
+bin/
+out/
+build/
+target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Mac system files
+.DS_Store
